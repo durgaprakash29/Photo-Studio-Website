@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vertex Photo Studio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Vertex Studio</h2>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#book">Book</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section id="home" class="hero">
+  <h1>Capture Your Best Moments</h1>
+  <p>Professional Photography for Every Occasion</p>
+  <button onclick="scrollToBook()">Book Now</button>
+</section>
+
+<section id="gallery" class="gallery">
+  <h2>Our Works</h2>
+  <div class="grid">
+    <img src="https://picsum.photos/300/300?1">
+    <img src="https://picsum.photos/300/300?2">
+    <img src="https://picsum.photos/300/300?3">
+    <img src="https://picsum.photos/300/300?4">
+    <img src="https://picsum.photos/300/300?5">
+    <img src="https://picsum.photos/300/300?6">
+  </div>
+</section>
+
+<section id="book" class="booking">
+  <h2>Book Your Session</h2>
+
+  <div class="form">
+    <input id="name" placeholder="Your Name">
+    <input id="phone" placeholder="Phone Number">
+    <input id="date" type="date">
+    <button onclick="book()">Confirm Booking</button>
+  </div>
+
+  <p id="msg"></p>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>📧durgaprakash0205@gmail.com</p>
+  <p>📞8754823433</p>
+</section>
+
+<footer>
+  <p>© 2026 Vertex Photo Studio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
